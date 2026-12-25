@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>지원 및 FAQ | 부부가계부 - DuoLedger</title>
+  <meta name="description" content="부부가계부(DuoLedger) iOS 앱 사용 가이드, iCloud 부부 공유 방법, Gemini API 키 설정 및 고객 문의" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-badge">D</span>
+        <span>DuoLedger <span class="muted" style="font-weight:600;">부부가계부</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="./index.html"><span data-lang="ko">소개</span><span data-lang="en">Overview</span></a>
+        <a href="./support.html" class="active"><span data-lang="ko">지원</span><span data-lang="en">Support</span></a>
+        <a href="./privacy.html"><span data-lang="ko">개인정보 처리방침</span><span data-lang="en">Privacy</span></a>
+        <button class="lang-toggle" id="langBtn" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding: 32px;">
+      <div data-lang="ko">
+        <span class="pill">고객 지원 · Support</span>
+        <h1>도움이 필요하신가요?</h1>
+        <p class="subtitle">
+          부부가계부(DuoLedger) 사용 중 궁금한 점, 버그 제보, 기능 제안이 있다면 언제든 이메일로 연락해 주세요. 영업일 기준 1~2일 이내에 답변드립니다.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:yzk0302@gmail.com?subject=[DuoLedger%20문의]">이메일 문의하기 (yzk0302@gmail.com)</a>
+        </div>
+      </div>
+      <div data-lang="en">
+        <span class="pill">Customer Support</span>
+        <h1>How can we help?</h1>
+        <p class="subtitle">
+          Have a question, bug report, or feature suggestion for DuoLedger? Reach out by email anytime — we typically respond within 1–2 business days.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:yzk0302@gmail.com?subject=[DuoLedger%20Support]">Email Support (yzk0302@gmail.com)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div data-lang="ko">
+        <h2>1. 배우자와 iCloud 실시간 공유 연결하기</h2>
+        <ol>
+          <li>두 분 모두 iPhone의 <strong>설정 → Apple 계정 → iCloud</strong>에서 iCloud 로그인 및 iCloud Drive가 켜져 있는지 확인합니다.</li>
+          <li>한 분이 앱 우측 상단 <strong>설정(⚙️) → 배우자 초대 링크 보내기</strong>를 탭하여 iMessage 또는 카카오톡으로 초대 링크를 전송합니다.</li>
+          <li>배우자가 초대 링크를 탭해 수락하면 두 기기의 가계부 데이터가 실시간으로 동기화됩니다.</li>
+          <li>각자 <strong>설정 → 작성자 태그</strong>에서 <code>남편</code> / <code>아내</code>를 기본값으로 지정해 두면 입력 시 자동으로 구분됩니다.</li>
+        </ol>
+      </div>
+      <div data-lang="en">
+        <h2>1. Connect with Your Partner via iCloud</h2>
+        <ol>
+          <li>Make sure both iPhones are signed into iCloud with iCloud Drive enabled in <strong>Settings → Apple Account → iCloud</strong>.</li>
+          <li>On one iPhone, open <strong>Settings (⚙️) → Send Partner Invite Link</strong> and share the link via Messages or another messenger.</li>
+          <li>Once your partner taps and accepts the link, both devices automatically sync in real time.</li>
+          <li>Set each device's default author tag (Husband / Wife / Shared) in Settings.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="card">
+      <div data-lang="ko">
+        <h2>2. Gemini AI 기능 설정 (선택 사항 · BYOK)</h2>
+        <p class="muted">
+          가계부 기본 기능(수동 입력, iCloud 공유, 예산·결제수단 관리, 할부, 고정 반복, 위젯)은 API 키 없이도 100% 사용할 수 있습니다.
+          AI 자연어·음성 입력, 영수증 OCR, 월별 AI 소비 분석 리포트를 사용하려면 개인 Google Gemini API 키를 등록해 주세요.
+        </p>
+        <ol>
+          <li><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a>에서 개인 Gemini API 키를 발급받습니다.</li>
+          <li>앱 내 <strong>설정(⚙️) → Gemini AI 설정</strong>에 키를 입력하고 <strong>API 키 저장</strong> 또는 <strong>선택 모델 연결 테스트</strong>를 누릅니다.</li>
+          <li>API 키는 기기의 안전한 <strong>Apple Keychain</strong>에만 저장되며, 개발자 서버로 전송되지 않습니다.</li>
+        </ol>
+      </div>
+      <div data-lang="en">
+        <h2>2. Optional Gemini AI Setup (Bring Your Own Key)</h2>
+        <p class="muted">
+          All core budgeting features (manual logging, iCloud couple sync, budgets, cards, installments, recurring rules, and widgets) work 100% without an API key.
+          To enable AI voice/text parsing, receipt OCR, and monthly AI reports:
+        </p>
+        <ol>
+          <li>Create a personal Gemini API key at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a>.</li>
+          <li>Open <strong>Settings (⚙️) → Gemini AI Settings</strong> inside DuoLedger, paste your key, and tap <strong>Save / Test Connection</strong>.</li>
+          <li>Your API key is stored solely in <strong>Apple Keychain</strong> and is never sent to our servers.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="card">
+      <div data-lang="ko">
+        <h2>자주 묻는 질문 (FAQ)</h2>
+
+        <div class="faq-item">
+          <h3>Q. 배우자도 앱을 따로 구매해야 하나요?</h3>
+          <p class="muted">Apple의 <strong>가족 공유(Family Sharing)</strong>가 설정된 부부라면 한 분만 구매하셔도 가족 구성원이 추가 비용 없이 함께 다운로드해 사용하실 수 있습니다.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Q. 동기화가 바로 반영되지 않을 때는 어떻게 하나요?</h3>
+          <p class="muted">두 기기 모두 iCloud 저장 공간이 남아 있는지, 저데이터 모드가 꺼져 있는지 확인해 주세요. 앱을 백그라운드에서 다시 열면 자동으로 최신 iCloud 변경 사항을 불러옵니다.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Q. 빈 가계부 공간이 두 개 생겼어요.</h3>
+          <p class="muted">초대 수락 직전 앱을 먼저 실행하면 빈 기본 공간이 하나 더 생성될 수 있습니다. <strong>설정(⚙️) → 가계부 공간 전환</strong>에서 거래가 있는 공유 가계부를 선택하고, 빈 중복 공간은 휴지통 아이콘으로 안전하게 삭제할 수 있습니다.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Q. 동작 버튼(Action Button)에 AI 빠른 입력을 연결하려면?</h3>
+          <p class="muted">iOS 18 이상에서 iPhone <strong>설정 → 동작 버튼 → 제어 항목</strong>을 선택한 뒤 <strong>부부가계부 · AI 빠른 입력</strong>을 지정하면 잠금 상태에서도 원탭으로 음성 입력을 시작할 수 있습니다.</p>
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+          <h3>Q. Does my partner need to buy the app separately?</h3>
+          <p class="muted">If you use Apple <strong>Family Sharing</strong>, one purchase covers your family group at no additional cost.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Q. Sync isn't updating immediately. What should I check?</h3>
+          <p class="muted">Confirm both devices are signed into iCloud with available storage and an active network connection. Reopening the app triggers an immediate sync check.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Q. How do I assign AI Quick Input to the iPhone Action Button?</h3>
+          <p class="muted">On iOS 18+, go to <strong>iPhone Settings → Action Button → Controls</strong> and choose DuoLedger's AI Quick Input control.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 DuoLedger (부부가계부). All rights reserved.</span>
+    <span>Support: <a href="mailto:yzk0302@gmail.com">yzk0302@gmail.com</a></span>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('langBtn');
+      const setLang = (lang) => {
+        document.body.classList.toggle('lang-en', lang === 'en');
+        document.documentElement.lang = lang;
+        btn.textContent = lang === 'en' ? '한국어' : 'EN';
+        localStorage.setItem('duoledger_lang', lang);
+      };
+      const params = new URLSearchParams(location.search);
+      const saved = params.get('lang') || localStorage.getItem('duoledger_lang') || (navigator.language.startsWith('ko') ? 'ko' : 'en');
+      setLang(saved === 'en' ? 'en' : 'ko');
+      btn.addEventListener('click', () => setLang(document.body.classList.contains('lang-en') ? 'ko' : 'en'));
+    })();
+  </script>
+</body>
+</html>

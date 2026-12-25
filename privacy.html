@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개인정보 처리방침 | 부부가계부 - DuoLedger</title>
+  <meta name="description" content="부부가계부(DuoLedger) iOS 앱 개인정보 처리방침 (Privacy Policy)" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-badge">D</span>
+        <span>DuoLedger <span class="muted" style="font-weight:600;">부부가계부</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="./index.html"><span data-lang="ko">소개</span><span data-lang="en">Overview</span></a>
+        <a href="./support.html"><span data-lang="ko">지원</span><span data-lang="en">Support</span></a>
+        <a href="./privacy.html" class="active"><span data-lang="ko">개인정보 처리방침</span><span data-lang="en">Privacy</span></a>
+        <button class="lang-toggle" id="langBtn" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding: 32px;">
+      <div data-lang="ko">
+        <span class="pill">시행일: 2026년 12월 21일</span>
+        <h1>개인정보 처리방침</h1>
+        <p class="subtitle">
+          부부가계부(DuoLedger, 이하 “앱”)는 사용자의 금융 기록과 개인정보를 최우선으로 보호합니다.
+          본 앱은 개발자 자체 서버를 운영하지 않으며, 회원가입·광고·행동 추적(Tracking)을 일절 수행하지 않습니다.
+        </p>
+      </div>
+      <div data-lang="en">
+        <span class="pill">Effective Date: December 21, 2026</span>
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">
+          DuoLedger ("the App") is built to protect your financial privacy.
+          We do not operate any developer-owned backend servers, do not require account registration, and do not include advertising or cross-app tracking.
+        </p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div data-lang="ko">
+        <h2>1. 수집하는 개인정보 및 저장 위치</h2>
+        <p>개발자는 사용자의 개인정보나 가계부 데이터를 개발자 서버로 수집, 저장, 열람하지 않습니다.</p>
+        <table>
+          <tr>
+            <th>가계부 데이터</th>
+            <td>수입·지출 내역, 카테고리, 예산, 결제수단, 고정 반복 규칙, AI 리포트 등은 사용자의 <strong>기기(Core Data)</strong> 및 사용자 본인의 <strong>Apple iCloud (CloudKit 비공개/공유 데이터베이스)</strong>에만 저장됩니다. 배우자 공유 기능 사용 시 사용자가 직접 초대한 배우자의 Apple 계정과만 iCloud를 통해 동기화됩니다.</td>
+          </tr>
+          <tr>
+            <th>Gemini API 키 (선택)</th>
+            <td>사용자가 선택적으로 입력한 Google Gemini API 키는 기기의 <strong>Apple Keychain</strong>(및 사용자 설정에 따른 iCloud Keychain)에만 암호화되어 저장됩니다.</td>
+          </tr>
+          <tr>
+            <th>앱 설정 및 위젯 스냅샷</th>
+            <td>기본 작성자 태그, 선택 모델 ID, 위젯 요약 수치는 기기 내 <code>UserDefaults</code> 및 동일 앱 그룹(App Group) 컨테이너에만 저장됩니다.</td>
+          </tr>
+        </table>
+      </div>
+
+      <div data-lang="en">
+        <h2>1. Data Collection &amp; Storage</h2>
+        <p>The developer does not collect, store, or access your personal or financial data on any developer-controlled server.</p>
+        <table>
+          <tr>
+            <th>Ledger Data</th>
+            <td>Transactions, categories, budgets, payment methods, recurring rules, and saved reports are stored solely on your device (Core Data) and in your personal <strong>Apple iCloud (CloudKit Private &amp; Shared Databases)</strong>. Partner sharing occurs exclusively through Apple's CloudKit sharing with the person you invite.</td>
+          </tr>
+          <tr>
+            <th>Gemini API Key (Optional)</th>
+            <td>If you choose to enter a Google Gemini API key, it is stored exclusively in <strong>Apple Keychain</strong> (and synced via iCloud Keychain if enabled on your Apple Account).</td>
+          </tr>
+          <tr>
+            <th>Preferences &amp; Widget Data</th>
+            <td>App preferences and monthly widget summary snapshots are stored locally in <code>UserDefaults</code> and the app's private App Group container.</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <div data-lang="ko">
+        <h2>2. 제3자 AI 서비스(Google Gemini API) 연동 및 데이터 전송</h2>
+        <p>
+          본 앱의 AI 빠른 입력(자연어·영수증/스크린샷 분석) 및 월별 AI 소비 분석 리포트 기능은 <strong>완전 선택 기능(BYOK: Bring Your Own Key)</strong>입니다.
+          사용자가 본인의 Google Gemini API 키를 직접 등록하고 AI 분석 버튼을 눌렀을 때에만 아래 데이터가 사용자의 기기에서 Google의 Gemini API(<code>generativelanguage.googleapis.com</code>)로 HTTPS 암호화 통신을 통해 직접 전송됩니다.
+        </p>
+        <ul>
+          <li><strong>AI 빠른 입력:</strong> 사용자가 입력한 자연어 텍스트, 첨부한 영수증·거래내역 이미지, 그리고 자동 분류를 위한 카테고리명·결제수단명 목록</li>
+          <li><strong>월별 AI 리포트:</strong> 해당 월(및 전월)의 카테고리별·작성자별 집계 요약 수치</li>
+        </ul>
+        <div class="notice">
+          개발자는 위 전송 데이터에 접근하거나 중간 서버에 보관하지 않습니다. Google Gemini API로 전송된 데이터의 처리 및 보관 정책은 <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Google Gemini API 약관</a> 및 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>을 따릅니다. AI 기능을 원치 않으시면 API 키를 등록하지 않거나 언제든 설정에서 삭제하실 수 있습니다.
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <h2>2. Third-Party AI Service (Google Gemini API)</h2>
+        <p>
+          AI Quick Input (natural language and receipt/screenshot parsing) and Monthly AI Reports are <strong>strictly optional (Bring Your Own Key)</strong>.
+          Only when you enter your own Google Gemini API key and explicitly trigger an AI analysis does the App send data directly from your device to Google's Gemini API (<code>generativelanguage.googleapis.com</code>) over HTTPS:
+        </p>
+        <ul>
+          <li><strong>AI Quick Input:</strong> Your entered text, attached receipt/screenshot images, and your category/payment method names for accurate classification.</li>
+          <li><strong>Monthly AI Report:</strong> Aggregated monthly (and prior-month) category and partner totals.</li>
+        </ul>
+        <div class="notice">
+          The developer never intercepts, logs, or stores data sent to Google Gemini. Data processed by Google Gemini is governed by the <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Google Gemini API Terms of Service</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. You can use all core app features without an API key or delete your key anytime in Settings.
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div data-lang="ko">
+        <h2>3. 기기 권한 사용 안내</h2>
+        <ul>
+          <li><strong>카메라:</strong> 사용자가 영수증을 직접 촬영해 AI 입력에 첨부할 때만 사용되며, 촬영 이미지는 분석 요청 외 별도 저장·공유되지 않습니다.</li>
+          <li><strong>사진 선택(PhotosPicker):</strong> 사용자가 직접 선택한 영수증·스크린샷 이미지만 일시적으로 읽어옵니다.</li>
+          <li><strong>마이크 및 음성 인식:</strong> 말로 지출을 입력할 때만 사용되며, 기기가 지원하는 경우 Apple 온디바이스 음성 인식(On-Device Speech Recognition)을 우선 사용합니다.</li>
+          <li><strong>클립보드:</strong> 사용자가 “붙여넣기” 버튼을 직접 눌렀을 때만 클립보드의 이미지를 읽어옵니다.</li>
+        </ul>
+      </div>
+
+      <div data-lang="en">
+        <h2>3. Device Permissions</h2>
+        <ul>
+          <li><strong>Camera:</strong> Used only when you choose to photograph a receipt for AI parsing.</li>
+          <li><strong>Photo Picker:</strong> Uses Apple's privacy-preserving PhotosPicker to access only the specific images you select.</li>
+          <li><strong>Microphone &amp; Speech Recognition:</strong> Used only when you activate voice dictation, preferring Apple's on-device speech recognition whenever supported.</li>
+          <li><strong>Clipboard:</strong> Accessed only when you explicitly tap the Paste button.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <div data-lang="ko">
+        <h2>4. 광고, 분석 SDK 및 추적 여부</h2>
+        <p>본 앱은 제3자 광고 SDK, 분석(Analytics) SDK, 크래시 수집 SDK를 포함하지 않으며, Apple의 앱 추적 투명성(ATT) 대상인 타사 추적(Tracking)을 수행하지 않습니다.</p>
+
+        <h2 style="margin-top:22px;">5. 데이터 삭제 및 사용자 권리</h2>
+        <p>모든 데이터는 사용자의 기기와 iCloud에 저장되어 있으므로, 앱 내 삭제 기능, iOS 설정의 iCloud 저장 공간 관리, 또는 앱 삭제를 통해 언제든 직접 데이터를 삭제할 수 있습니다. 저장된 Gemini API 키는 <strong>설정 → 저장된 API 키 삭제</strong>에서 즉시 제거할 수 있습니다.</p>
+
+        <h2 style="margin-top:22px;">6. 아동의 개인정보 보호</h2>
+        <p>본 앱은 만 14세 미만(또는 미국 COPPA 기준 만 13세 미만) 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+        <h2 style="margin-top:22px;">7. 개인정보 보호 문의처</h2>
+        <p>본 개인정보 처리방침에 대한 문의 사항은 아래 이메일로 연락해 주세요.</p>
+        <ul>
+          <li><strong>운영자:</strong> DuoLedger 개발자</li>
+          <li><strong>이메일:</strong> <a href="mailto:yzk0302@gmail.com">yzk0302@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <div data-lang="en">
+        <h2>4. Ads, Analytics &amp; Tracking</h2>
+        <p>DuoLedger contains no third-party advertising SDKs, analytics SDKs, or tracking technologies, and does not track you across apps or websites.</p>
+
+        <h2 style="margin-top:22px;">5. Data Deletion &amp; Control</h2>
+        <p>Because all ledger data resides on your device and in your personal iCloud account, you have full control to edit or delete any data directly in the App, via iOS iCloud Storage settings, or by uninstalling the App. You may delete your stored Gemini API key at any time in <strong>Settings → Delete Saved API Key</strong>.</p>
+
+        <h2 style="margin-top:22px;">6. Children's Privacy</h2>
+        <p>The App does not knowingly collect personal information from children under 13 (or under 14 in South Korea).</p>
+
+        <h2 style="margin-top:22px;">7. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please contact us:</p>
+        <ul>
+          <li><strong>Developer:</strong> DuoLedger</li>
+          <li><strong>Email:</strong> <a href="mailto:yzk0302@gmail.com">yzk0302@gmail.com</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 DuoLedger (부부가계부). All rights reserved.</span>
+    <span>Privacy Contact: <a href="mailto:yzk0302@gmail.com">yzk0302@gmail.com</a></span>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('langBtn');
+      const setLang = (lang) => {
+        document.body.classList.toggle('lang-en', lang === 'en');
+        document.documentElement.lang = lang;
+        btn.textContent = lang === 'en' ? '한국어' : 'EN';
+        localStorage.setItem('duoledger_lang', lang);
+      };
+      const params = new URLSearchParams(location.search);
+      const saved = params.get('lang') || localStorage.getItem('duoledger_lang') || (navigator.language.startsWith('ko') ? 'ko' : 'en');
+      setLang(saved === 'en' ? 'en' : 'ko');
+      btn.addEventListener('click', () => setLang(document.body.classList.contains('lang-en') ? 'ko' : 'en'));
+    })();
+  </script>
+</body>
+</html>
